@@ -1,0 +1,37 @@
+{
+  "ambush": {
+    "title": "Засада на лесной дороге",
+    "subtitle": "Первая битва после отставки",
+    "background": "bg_battle",
+    "allies": [
+      "count",
+      "guard",
+      "guard",
+      "guardsman",
+      "guardsman"
+    ],
+    "enemies": [
+      "bandit_axe",
+      "bandit_sword",
+      "bandit_bow"
+    ],
+    "result_flag": "ambush_result",
+    "victory_flags": {
+      "ambush_won": true,
+      "ambush_lost": false,
+      "supplies_lost": false,
+      "wounded": false
+    },
+    "defeat_flags": {
+      "ambush_won": false,
+      "ambush_lost": true,
+      "supplies_lost": true,
+      "wounded": true
+    },
+    "victory_node": "victory_road",
+    "defeat_node": "defeat_road",
+    "hint": "Исход боя изменит дальнейший сюжет. Инициатива определяет порядок ходов; «Воодушевление» графа ускорит союзников.",
+    "tutorial": true,
+    "music": "battle"
+  }
+}

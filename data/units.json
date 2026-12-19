@@ -1,0 +1,124 @@
+{
+  "count": {
+    "name": "Граф",
+    "role": "Командир отряда",
+    "side": "ally",
+    "max_hp": 140,
+    "attack": 24,
+    "physical_defense": 12,
+    "magic_defense": 8,
+    "initiative": 20,
+    "abilities": [
+      "count_thrust",
+      "count_sweep",
+      "count_inspire",
+      "basic_attack"
+    ],
+    "short": "Граф"
+  },
+  "guard": {
+    "name": "Стражник",
+    "role": "Ближний бой",
+    "side": "ally",
+    "max_hp": 95,
+    "attack": 16,
+    "physical_defense": 12,
+    "magic_defense": 6,
+    "initiative": 13,
+    "abilities": [
+      "guard_stab",
+      "guard_defend",
+      "basic_attack"
+    ],
+    "short": "Стражник"
+  },
+  "guardsman": {
+    "name": "Гвардеец",
+    "role": "Ближний бой",
+    "side": "ally",
+    "max_hp": 105,
+    "attack": 18,
+    "physical_defense": 14,
+    "magic_defense": 6,
+    "initiative": 10,
+    "abilities": [
+      "guardsman_charge",
+      "guardsman_sweep",
+      "basic_attack"
+    ],
+    "short": "Гвардеец"
+  },
+  "archer": {
+    "name": "Лучник",
+    "role": "Дальний бой",
+    "side": "ally",
+    "max_hp": 80,
+    "attack": 17,
+    "physical_defense": 8,
+    "magic_defense": 6,
+    "initiative": 17,
+    "abilities": [
+      "archer_aimed",
+      "archer_volley",
+      "basic_attack"
+    ],
+    "short": "Лучник"
+  },
+  "captain": {
+    "name": "Капитан стражи",
+    "role": "Ближний бой",
+    "side": "ally",
+    "max_hp": 120,
+    "attack": 20,
+    "physical_defense": 14,
+    "magic_defense": 8,
+    "initiative": 16,
+    "abilities": [
+      "captain_slash",
+      "basic_attack"
+    ],
+    "short": "Капитан"
+  },
+  "bandit_axe": {
+    "name": "Бандит с топором",
+    "role": "Ближний бой",
+    "side": "enemy",
+    "max_hp": 220,
+    "attack": 44,
+    "physical_defense": 7,
+    "magic_defense": 2,
+    "initiative": 12,
+    "abilities": [
+      "basic_attack"
+    ],
+    "short": "Бандит · топор"
+  },
+  "bandit_sword": {
+    "name": "Бандит с мечом",
+    "role": "Ближний бой",
+    "side": "enemy",
+    "max_hp": 180,
+    "attack": 36,
+    "physical_defense": 8,
+    "magic_defense": 2,
+    "initiative": 15,
+    "abilities": [
+      "basic_attack"
+    ],
+    "short": "Бандит · меч"
+  },
+  "bandit_bow": {
+    "name": "Бандит с луком",
+    "role": "Дальний бой",
+    "side": "enemy",
+    "max_hp": 130,
+    "attack": 29,
+    "physical_defense": 4,
+    "magic_defense": 2,
+    "initiative": 17,
+    "abilities": [
+      "basic_attack"
+    ],
+    "short": "Бандит · лук"
+  }
+}
